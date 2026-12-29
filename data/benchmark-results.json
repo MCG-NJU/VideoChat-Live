@@ -1,0 +1,1457 @@
+{
+  "title": "VideoChat-Live benchmark result charts",
+  "source": "Feishu MLIkwbgpZiqnoHkqbtlc4wEznHd, revision 604 and data/ipibench-results.json",
+  "excluded": [
+    "Qwen3.5-Base",
+    "Qwen3.6-Base",
+    "VideoChat-Live-T-4B",
+    "@VCLT4B@@",
+    "Qwen3-VL-Base"
+  ],
+  "groups": [
+    {
+      "id": "proactive",
+      "label": "Proactive response",
+      "benchmarks": [
+        "interactionbench",
+        "proactivevqa",
+        "omnimmi_pa",
+        "ovo_timing",
+        "vispeak",
+        "ipibench"
+      ]
+    },
+    {
+      "id": "perception_memory",
+      "label": "Perception & memory",
+      "benchmarks": [
+        "ovo_bench",
+        "streamingbench",
+        "ovbench",
+        "odvbench"
+      ]
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "proactivevqa",
+      "group": "proactive",
+      "title": "ProactiveVQA",
+      "metric_label": "PAUC-F / PAUC",
+      "metrics": [
+        "PAUC-F",
+        "PAUC"
+      ],
+      "sort_metric": "PAUC-F",
+      "source": "Feishu main table, revision 604",
+      "sort_options": [
+        {
+          "label": "PAUC-F",
+          "metric": "PAUC-F",
+          "suffix": ""
+        },
+        {
+          "label": "PAUC",
+          "metric": "PAUC",
+          "suffix": "_rank_pauc"
+        }
+      ]
+    },
+    {
+      "id": "omnimmi_pa",
+      "group": "proactive",
+      "title": "OmniMMI-PA",
+      "metric_label": "F1 / First",
+      "metrics": [
+        "F1",
+        "First"
+      ],
+      "sort_metric": "F1",
+      "source": "Feishu main table, revision 604",
+      "sort_options": [
+        {
+          "label": "F1",
+          "metric": "F1",
+          "suffix": ""
+        },
+        {
+          "label": "First-hit accuracy",
+          "metric": "First",
+          "suffix": "_rank_first"
+        }
+      ]
+    },
+    {
+      "id": "interactionbench",
+      "group": "proactive",
+      "title": "InteractionBench",
+      "metric_label": "Total score",
+      "metrics": [
+        "score"
+      ],
+      "sort_metric": "score",
+      "source": "Feishu main table, revision 604",
+      "sort_options": []
+    },
+    {
+      "id": "ovo_timing",
+      "group": "proactive",
+      "title": "OVO-Timing",
+      "metric_label": "Score",
+      "metrics": [
+        "score"
+      ],
+      "sort_metric": "score",
+      "source": "Feishu main table, revision 604",
+      "sort_options": []
+    },
+    {
+      "id": "vispeak",
+      "group": "proactive",
+      "title": "ViSpeak-Bench",
+      "metric_label": "Score",
+      "metrics": [
+        "score"
+      ],
+      "sort_metric": "score",
+      "source": "Feishu main table, revision 604",
+      "sort_options": []
+    },
+    {
+      "id": "ovo_bench",
+      "group": "perception_memory",
+      "title": "OVO-Bench",
+      "metric_label": "Score",
+      "metrics": [
+        "score"
+      ],
+      "sort_metric": "score",
+      "source": "Feishu main table, revision 604",
+      "sort_options": []
+    },
+    {
+      "id": "streamingbench",
+      "group": "perception_memory",
+      "title": "StreamingBench · Real-Time",
+      "metric_label": "Score",
+      "metrics": [
+        "score"
+      ],
+      "sort_metric": "score",
+      "source": "Feishu main table, revision 604",
+      "sort_options": []
+    },
+    {
+      "id": "ovbench",
+      "group": "perception_memory",
+      "title": "OVBench",
+      "metric_label": "Score",
+      "metrics": [
+        "score"
+      ],
+      "sort_metric": "score",
+      "source": "Feishu main table, revision 604",
+      "sort_options": []
+    },
+    {
+      "id": "odvbench",
+      "group": "perception_memory",
+      "title": "ODVBench",
+      "metric_label": "Score",
+      "metrics": [
+        "score"
+      ],
+      "sort_metric": "score",
+      "source": "Feishu main table, revision 604",
+      "sort_options": []
+    },
+    {
+      "id": "ipibench",
+      "group": "proactive",
+      "title": "IPIBench",
+      "metric_label": "Score",
+      "metrics": [
+        "score"
+      ],
+      "sort_metric": "score",
+      "source": "research/ipibench_inventory_20261220/ipi_results_all_models.csv",
+      "note": "IPIBench uses the selected inventory rows. GPT-Live-1.2 and LLaVA-OV 2.5 9B use subsets. Both LiveCue sizes are unreported.",
+      "homepage_note": "GPT-Live-1.2 (Lite) and LLaVA-OV 2.5 9B (3,738 samples) use IPIBench subsets.",
+      "score_decimals": 3
+    }
+  ],
+  "models": [
+    {
+      "name": "Mage-VL",
+      "short": "Mage-VL",
+      "score": 21.3,
+      "group": "open",
+      "badge": "MAGE",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/microsoft-window.png",
+      "logo_color": "#00A4EF",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "4B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC": 32.8
+        },
+        "omnimmi_pa": {
+          "F1": 14.6,
+          "First": 7.0
+        },
+        "interactionbench": 21.3,
+        "ovo_timing": 22.5,
+        "vispeak": 1.8,
+        "ovo_bench": 60.2,
+        "streamingbench": 82.1,
+        "ovbench": 57.5,
+        "odvbench": 64.1
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC": 32.8
+        },
+        "omnimmi_pa": {
+          "F1": 14.6,
+          "First": 7.0
+        },
+        "interactionbench": {
+          "score": 21.3
+        },
+        "ovo_timing": {
+          "score": 22.5
+        },
+        "vispeak": {
+          "score": 1.8
+        },
+        "ovo_bench": {
+          "score": 60.2
+        },
+        "streamingbench": {
+          "score": 82.1
+        },
+        "ovbench": {
+          "score": 57.5
+        },
+        "odvbench": {
+          "score": 64.1
+        },
+        "ipibench": {
+          "score": 3.210191
+        }
+      }
+    },
+    {
+      "name": "VideoChat3",
+      "short": "VideoChat3",
+      "score": 23.3,
+      "group": "open",
+      "badge": "VC3",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/videochat3-local.png",
+      "logo_color": "#6C9F48",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "4B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 29.8,
+          "PAUC": 28.3
+        },
+        "omnimmi_pa": {
+          "F1": 36.5,
+          "First": 37.5
+        },
+        "interactionbench": 23.3,
+        "ovo_timing": 8.1,
+        "vispeak": 3.9,
+        "ovo_bench": 59.6,
+        "streamingbench": 81.9,
+        "ovbench": 62.5,
+        "odvbench": 70.8
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 29.8,
+          "PAUC": 28.3
+        },
+        "omnimmi_pa": {
+          "F1": 36.5,
+          "First": 37.5
+        },
+        "interactionbench": {
+          "score": 23.3
+        },
+        "ovo_timing": {
+          "score": 8.1
+        },
+        "vispeak": {
+          "score": 3.9
+        },
+        "ovo_bench": {
+          "score": 59.6
+        },
+        "streamingbench": {
+          "score": 81.9
+        },
+        "ovbench": {
+          "score": 62.5
+        },
+        "odvbench": {
+          "score": 70.8
+        },
+        "ipibench": {
+          "score": 1.237779
+        }
+      }
+    },
+    {
+      "name": "JoyAI-VL-Interaction",
+      "short": "JoyAI",
+      "score": 28.2,
+      "group": "open",
+      "badge": "JOY",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/joyai-local.png",
+      "logo_color": "#D65C63",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "8B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 12.5,
+          "PAUC": 39.7
+        },
+        "omnimmi_pa": {
+          "F1": 37.6,
+          "First": 18.5
+        },
+        "interactionbench": 28.2,
+        "ovo_timing": 17.6,
+        "vispeak": 44.2,
+        "ovo_bench": 63.4,
+        "streamingbench": 82.7,
+        "ovbench": 62.3,
+        "odvbench": 68.6
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 12.5,
+          "PAUC": 39.7
+        },
+        "omnimmi_pa": {
+          "F1": 37.6,
+          "First": 18.5
+        },
+        "interactionbench": {
+          "score": 28.2
+        },
+        "ovo_timing": {
+          "score": 17.6
+        },
+        "vispeak": {
+          "score": 44.2
+        },
+        "ovo_bench": {
+          "score": 63.4
+        },
+        "streamingbench": {
+          "score": 82.7
+        },
+        "ovbench": {
+          "score": 62.3
+        },
+        "odvbench": {
+          "score": 68.6
+        },
+        "ipibench": {
+          "score": 11.413573
+        }
+      }
+    },
+    {
+      "name": "AURA 8B",
+      "short": "AURA 8B",
+      "score": 30.1,
+      "group": "open",
+      "badge": "A8",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/aura-mascot.png",
+      "logo_color": "#67C9D4",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "8B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 41.7,
+          "PAUC": 35.8
+        },
+        "omnimmi_pa": {
+          "F1": 42.3,
+          "First": 40.0
+        },
+        "interactionbench": 30.1,
+        "ovo_timing": 22.3,
+        "vispeak": 16.6,
+        "ovo_bench": 58.8,
+        "streamingbench": 83.2,
+        "ovbench": 58.3,
+        "odvbench": 65.6
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 41.7,
+          "PAUC": 35.8
+        },
+        "omnimmi_pa": {
+          "F1": 42.3,
+          "First": 40.0
+        },
+        "interactionbench": {
+          "score": 30.1
+        },
+        "ovo_timing": {
+          "score": 22.3
+        },
+        "vispeak": {
+          "score": 16.6
+        },
+        "ovo_bench": {
+          "score": 58.8
+        },
+        "streamingbench": {
+          "score": 83.2
+        },
+        "ovbench": {
+          "score": 58.3
+        },
+        "odvbench": {
+          "score": 65.6
+        },
+        "ipibench": {
+          "score": 7.998836
+        }
+      },
+      "table_name": "AURA"
+    },
+    {
+      "name": "Realtime-Venus-Omni",
+      "short": "Venus",
+      "score": 31.4,
+      "group": "open",
+      "badge": "V",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/ant-icon.png",
+      "logo_color": "#128FEF",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "9B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 25.0,
+          "PAUC": 28.1
+        },
+        "omnimmi_pa": {
+          "F1": 35.0,
+          "First": 35.0
+        },
+        "interactionbench": 31.4,
+        "ovo_timing": 7.4,
+        "vispeak": 25.2
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 25.0,
+          "PAUC": 28.1
+        },
+        "omnimmi_pa": {
+          "F1": 35.0,
+          "First": 35.0
+        },
+        "interactionbench": {
+          "score": 31.4
+        },
+        "ovo_timing": {
+          "score": 7.4
+        },
+        "vispeak": {
+          "score": 25.2
+        },
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null,
+        "ipibench": {
+          "score": 13.449023
+        }
+      }
+    },
+    {
+      "name": "Sage-Interaction",
+      "short": "Sage",
+      "score": 36.6,
+      "group": "open",
+      "badge": "SAGE",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/sage-user.png",
+      "logo_color": "#27498A",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "—",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 22.8,
+          "PAUC": 36.2
+        },
+        "omnimmi_pa": {
+          "F1": 54.9,
+          "First": 55.0
+        },
+        "interactionbench": 36.6,
+        "ovo_timing": 16.2,
+        "vispeak": 35.6
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 22.8,
+          "PAUC": 36.2
+        },
+        "omnimmi_pa": {
+          "F1": 54.9,
+          "First": 55.0
+        },
+        "interactionbench": {
+          "score": 36.6
+        },
+        "ovo_timing": {
+          "score": 16.2
+        },
+        "vispeak": {
+          "score": 35.6
+        },
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null,
+        "ipibench": {
+          "score": 14.408221
+        }
+      }
+    },
+    {
+      "name": "MiniCPM-o-4.5",
+      "short": "MiniCPM-o",
+      "score": 21.4,
+      "group": "open",
+      "badge": "MINI",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/modelbest-icon.png",
+      "logo_color": "#2945A3",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "9B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 24.3,
+          "PAUC": 29.7
+        },
+        "omnimmi_pa": {
+          "F1": 17.7,
+          "First": 3.5
+        },
+        "interactionbench": 21.4,
+        "ovo_timing": 11.6,
+        "vispeak": 13.6
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 24.3,
+          "PAUC": 29.7
+        },
+        "omnimmi_pa": {
+          "F1": 17.7,
+          "First": 3.5
+        },
+        "interactionbench": {
+          "score": 21.4
+        },
+        "ovo_timing": {
+          "score": 11.6
+        },
+        "vispeak": {
+          "score": 13.6
+        },
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null,
+        "ipibench": {
+          "score": 1.355395
+        }
+      }
+    },
+    {
+      "name": "MOSS-VL-Realtime",
+      "short": "MOSS",
+      "score": 40.5,
+      "group": "open",
+      "badge": "MOSS",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/moss-icon.png",
+      "logo_color": "#66B9C5",
+      "logo_size": [
+        40,
+        34
+      ],
+      "size": "11B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 40.7,
+          "PAUC": 43.9
+        },
+        "omnimmi_pa": {
+          "F1": 62.4,
+          "First": 63.5
+        },
+        "interactionbench": 40.5,
+        "ovo_timing": 30.9,
+        "vispeak": 46.0,
+        "ovo_bench": 66.4,
+        "streamingbench": 82.9,
+        "ovbench": 53.7,
+        "odvbench": 63.9
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 40.7,
+          "PAUC": 43.9
+        },
+        "omnimmi_pa": {
+          "F1": 62.4,
+          "First": 63.5
+        },
+        "interactionbench": {
+          "score": 40.5
+        },
+        "ovo_timing": {
+          "score": 30.9
+        },
+        "vispeak": {
+          "score": 46.0
+        },
+        "ovo_bench": {
+          "score": 66.4
+        },
+        "streamingbench": {
+          "score": 82.9
+        },
+        "ovbench": {
+          "score": 53.7
+        },
+        "odvbench": {
+          "score": 63.9
+        },
+        "ipibench": {
+          "score": 11.717985
+        }
+      }
+    },
+    {
+      "name": "BLIP-Live-Qwen",
+      "short": "BLIP",
+      "badge": "BLIP",
+      "logo_color": "#00A1E0",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "35B-A3B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 49.1,
+          "PAUC": 45.1
+        }
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 49.1,
+          "PAUC": 45.1
+        },
+        "omnimmi_pa": null,
+        "interactionbench": null,
+        "ovo_timing": null,
+        "vispeak": null,
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null
+      },
+      "ranking_excluded": true,
+      "ranking_exclusion_reason": "Only one reported benchmark result. Keep it in its ProactiveVQA chart and omit it from cross-benchmark rankings.",
+      "logo": "./assets/model-logos/chart/salesforce-ai-research.png"
+    },
+    {
+      "name": "LLaVA-OV 2.5 4B",
+      "short": "LLaVA-OV",
+      "score": 36.9,
+      "group": "open",
+      "badge": "LLaVA",
+      "color": "#0C2B56",
+      "logo_color": "#C653B2",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "4B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 36.6,
+          "PAUC": 30.9
+        },
+        "omnimmi_pa": {
+          "F1": 62.7,
+          "First": 62.5
+        },
+        "interactionbench": 36.9,
+        "ovo_timing": 22.4,
+        "vispeak": 27.0,
+        "ovo_bench": 68.9,
+        "streamingbench": 85.3,
+        "ovbench": 47.5,
+        "odvbench": 62.0
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 36.6,
+          "PAUC": 30.9
+        },
+        "omnimmi_pa": {
+          "F1": 62.7,
+          "First": 62.5
+        },
+        "interactionbench": {
+          "score": 36.9
+        },
+        "ovo_timing": {
+          "score": 22.4
+        },
+        "vispeak": {
+          "score": 27.0
+        },
+        "ovo_bench": {
+          "score": 68.9
+        },
+        "streamingbench": {
+          "score": 85.3
+        },
+        "ovbench": {
+          "score": 47.5
+        },
+        "odvbench": {
+          "score": 62.0
+        },
+        "ipibench": {
+          "score": 13.817403
+        }
+      },
+      "logo": "./assets/model-logos/chart/glint-lab.png",
+      "table_name": "LLaVA-OV 2.5"
+    },
+    {
+      "name": "AURA-2.0",
+      "short": "AURA 2",
+      "score": 34.6,
+      "group": "open",
+      "badge": "A2",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/aura-mascot.png",
+      "logo_color": "#67C9D4",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "9B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 20.5,
+          "PAUC": 46.6
+        },
+        "omnimmi_pa": {
+          "F1": 24.5,
+          "First": 22.5
+        },
+        "interactionbench": 34.6,
+        "ovo_timing": 20.5,
+        "vispeak": 45.0,
+        "ovo_bench": 65.3,
+        "streamingbench": 85.8,
+        "ovbench": 54.4,
+        "odvbench": 58.9
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 20.5,
+          "PAUC": 46.6
+        },
+        "omnimmi_pa": {
+          "F1": 24.5,
+          "First": 22.5
+        },
+        "interactionbench": {
+          "score": 34.6
+        },
+        "ovo_timing": {
+          "score": 20.5
+        },
+        "vispeak": {
+          "score": 45.0
+        },
+        "ovo_bench": {
+          "score": 65.3
+        },
+        "streamingbench": {
+          "score": 85.8
+        },
+        "ovbench": {
+          "score": 54.4
+        },
+        "odvbench": {
+          "score": 58.9
+        },
+        "ipibench": {
+          "score": 20.949409
+        }
+      }
+    },
+    {
+      "name": "ALIVE",
+      "short": "ALIVE",
+      "score": 39.5,
+      "group": "open",
+      "badge": "ALIVE",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/alive-icon.png",
+      "logo_color": "#183D7A",
+      "logo_size": [
+        40,
+        34
+      ],
+      "size": "8B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 30.1,
+          "PAUC": 48.3
+        },
+        "omnimmi_pa": {
+          "F1": 41.2,
+          "First": 38.5
+        },
+        "interactionbench": 39.5,
+        "ovo_timing": 37.6,
+        "vispeak": 22.5,
+        "ovo_bench": 66.5,
+        "streamingbench": 86.5,
+        "ovbench": 62.2,
+        "odvbench": 60.0
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 30.1,
+          "PAUC": 48.3
+        },
+        "omnimmi_pa": {
+          "F1": 41.2,
+          "First": 38.5
+        },
+        "interactionbench": {
+          "score": 39.5
+        },
+        "ovo_timing": {
+          "score": 37.6
+        },
+        "vispeak": {
+          "score": 22.5
+        },
+        "ovo_bench": {
+          "score": 66.5
+        },
+        "streamingbench": {
+          "score": 86.5
+        },
+        "ovbench": {
+          "score": 62.2
+        },
+        "odvbench": {
+          "score": 60.0
+        },
+        "ipibench": {
+          "score": 23.961237
+        }
+      }
+    },
+    {
+      "name": "OneStreamer",
+      "short": "OneStreamer",
+      "score": 38.2,
+      "group": "open",
+      "badge": "ONE",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/onestreamer-official.png",
+      "logo_color": "#1279D7",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "4B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 38.8,
+          "PAUC": 39.1
+        },
+        "omnimmi_pa": {
+          "F1": 47.6,
+          "First": 43.0
+        },
+        "interactionbench": 38.2,
+        "ovo_timing": 29.0,
+        "vispeak": 60.5,
+        "ovo_bench": 68.5,
+        "streamingbench": 86.9,
+        "ovbench": 66.8,
+        "odvbench": 71.3
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 38.8,
+          "PAUC": 39.1
+        },
+        "omnimmi_pa": {
+          "F1": 47.6,
+          "First": 43.0
+        },
+        "interactionbench": {
+          "score": 38.2
+        },
+        "ovo_timing": {
+          "score": 29.0
+        },
+        "vispeak": {
+          "score": 60.5
+        },
+        "ovo_bench": {
+          "score": 68.5
+        },
+        "streamingbench": {
+          "score": 86.9
+        },
+        "ovbench": {
+          "score": 66.8
+        },
+        "odvbench": {
+          "score": 71.3
+        },
+        "ipibench": {
+          "score": 16.251285
+        }
+      }
+    },
+    {
+      "name": "Inkling Interaction",
+      "short": "Inkling",
+      "score": 48.9,
+      "group": "closed",
+      "badge": "INK",
+      "color": "#F6921E",
+      "logo": "./assets/model-logos/chart/thinking-machines.png",
+      "logo_color": "#7A6F9B",
+      "logo_size": [
+        68,
+        28
+      ],
+      "size": "410B-A11.6B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC": 52.3
+        },
+        "interactionbench": 48.9
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC": 52.3
+        },
+        "omnimmi_pa": null,
+        "interactionbench": {
+          "score": 48.9
+        },
+        "ovo_timing": null,
+        "vispeak": null,
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null
+      }
+    },
+    {
+      "name": "Gemini 4 Live",
+      "short": "Gemini",
+      "score": 31.3,
+      "group": "closed",
+      "badge": "G",
+      "color": "#F6921E",
+      "logo": "./assets/model-logos/chart/gemini-official.png",
+      "logo_color": "#4285F4",
+      "logo_size": [
+        38,
+        38
+      ],
+      "size": "—",
+      "scores": {
+        "proactivevqa": {
+          "PAUC": 49.8
+        },
+        "interactionbench": 31.3
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC": 49.8
+        },
+        "omnimmi_pa": null,
+        "interactionbench": {
+          "score": 31.3
+        },
+        "ovo_timing": null,
+        "vispeak": null,
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null
+      }
+    },
+    {
+      "name": "GPT-Live-1.2",
+      "short": "GPT-Live",
+      "score": 52.8,
+      "group": "closed",
+      "badge": "GPT",
+      "color": "#F6921E",
+      "logo": "./assets/model-logos/chart/openai-gpt-official.png",
+      "logo_color": "#111827",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "—",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 51.6,
+          "PAUC": 51.1
+        },
+        "omnimmi_pa": {
+          "F1": 65.7,
+          "First": 62.5
+        },
+        "interactionbench": 52.8,
+        "ovo_timing": 46.6,
+        "vispeak": 61.4
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 51.6,
+          "PAUC": 51.1
+        },
+        "omnimmi_pa": {
+          "F1": 65.7,
+          "First": 62.5
+        },
+        "interactionbench": {
+          "score": 52.8
+        },
+        "ovo_timing": {
+          "score": 46.6
+        },
+        "vispeak": {
+          "score": 61.4
+        },
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null,
+        "ipibench": {
+          "score": 26.049383
+        }
+      }
+    },
+    {
+      "name": "VideoChat-Live-4B",
+      "short": "VCL 4B",
+      "score": 54.7,
+      "group": "ours",
+      "badge": "4B",
+      "color": "#4F9A63",
+      "logo": "./assets/model-logos/chart/videochat-live-official.png",
+      "logo_color": "#4F9A63",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "4B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 55.2,
+          "PAUC": 53.5
+        },
+        "omnimmi_pa": {
+          "F1": 70.0,
+          "First": 62.0
+        },
+        "interactionbench": 54.7,
+        "ovo_timing": 53.0,
+        "vispeak": 71.1,
+        "ovo_bench": 71.3,
+        "streamingbench": 87.1,
+        "ovbench": 69.0,
+        "odvbench": 76.2
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 55.2,
+          "PAUC": 53.5
+        },
+        "omnimmi_pa": {
+          "F1": 70.0,
+          "First": 62.0
+        },
+        "interactionbench": {
+          "score": 54.7
+        },
+        "ovo_timing": {
+          "score": 53.0
+        },
+        "vispeak": {
+          "score": 71.1
+        },
+        "ovo_bench": {
+          "score": 71.3
+        },
+        "streamingbench": {
+          "score": 87.1
+        },
+        "ovbench": {
+          "score": 69.0
+        },
+        "odvbench": {
+          "score": 76.2
+        },
+        "ipibench": {
+          "score": 22.000351
+        }
+      }
+    },
+    {
+      "name": "VideoChat-Live-Pro",
+      "short": "VCL Pro",
+      "score": 56.0,
+      "group": "ours",
+      "badge": "PRO",
+      "color": "#4F9A63",
+      "logo": "./assets/model-logos/chart/videochat-live-official.png",
+      "logo_color": "#4F9A63",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "35B-A3B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 59.0,
+          "PAUC": 54.4
+        },
+        "omnimmi_pa": {
+          "F1": 75.8,
+          "First": 76.5
+        },
+        "interactionbench": 56.0,
+        "ovo_timing": 55.7,
+        "vispeak": 75.7,
+        "ovo_bench": 75.3,
+        "streamingbench": 89.9,
+        "ovbench": 73.0,
+        "odvbench": 78.3
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 59.0,
+          "PAUC": 54.4
+        },
+        "omnimmi_pa": {
+          "F1": 75.8,
+          "First": 76.5
+        },
+        "interactionbench": {
+          "score": 56.0
+        },
+        "ovo_timing": {
+          "score": 55.7
+        },
+        "vispeak": {
+          "score": 75.7
+        },
+        "ovo_bench": {
+          "score": 75.3
+        },
+        "streamingbench": {
+          "score": 89.9
+        },
+        "ovbench": {
+          "score": 73.0
+        },
+        "odvbench": {
+          "score": 78.3
+        },
+        "ipibench": {
+          "score": 24.063329
+        }
+      }
+    },
+    {
+      "name": "LiveCue 4B",
+      "table_name": "LiveCue",
+      "short": "LiveCue 4B",
+      "score": 39.2,
+      "group": "open",
+      "badge": "LC",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/livecue_mark.svg",
+      "logo_color": "#4E8A64",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "4B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 33.5,
+          "PAUC": 44.5
+        },
+        "omnimmi_pa": {
+          "F1": 48.7,
+          "First": 43.5
+        },
+        "interactionbench": 39.2,
+        "ovo_timing": 25.2,
+        "vispeak": 53.0
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 33.5,
+          "PAUC": 44.5
+        },
+        "omnimmi_pa": {
+          "F1": 48.7,
+          "First": 43.5
+        },
+        "interactionbench": {
+          "score": 39.2
+        },
+        "ovo_timing": {
+          "score": 25.2
+        },
+        "vispeak": {
+          "score": 53.0
+        },
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null,
+        "ipibench": null
+      }
+    },
+    {
+      "name": "LiveCue 35B-A3B",
+      "table_name": "LiveCue",
+      "short": "LiveCue 35B-A3B",
+      "score": 43.8,
+      "group": "open",
+      "badge": "LC",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/livecue_mark.svg",
+      "logo_color": "#4E8A64",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "35B-A3B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 30.5,
+          "PAUC": 48.9
+        },
+        "omnimmi_pa": {
+          "F1": 39.7,
+          "First": 40.5
+        },
+        "interactionbench": 43.8,
+        "ovo_timing": 32.3,
+        "vispeak": 55.6
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 30.5,
+          "PAUC": 48.9
+        },
+        "omnimmi_pa": {
+          "F1": 39.7,
+          "First": 40.5
+        },
+        "interactionbench": {
+          "score": 43.8
+        },
+        "ovo_timing": {
+          "score": 32.3
+        },
+        "vispeak": {
+          "score": 55.6
+        },
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null,
+        "ipibench": null
+      }
+    },
+    {
+      "name": "LLaVA-OV 2.5 9B",
+      "table_name": "LLaVA-OV 2.5",
+      "short": "LLaVA-OV 2.5 9B",
+      "score": 40.5,
+      "group": "open",
+      "badge": "LLaVA",
+      "color": "#0C2B56",
+      "logo": "./assets/model-logos/chart/glint-lab.png",
+      "logo_color": "#C653B2",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "9B",
+      "scores": {
+        "proactivevqa": {
+          "PAUC-F": 43.6,
+          "PAUC": 38.2
+        },
+        "omnimmi_pa": {
+          "F1": 64.0,
+          "First": 62.5
+        },
+        "interactionbench": 40.5,
+        "ovo_timing": 17.9,
+        "vispeak": 43.8,
+        "streamingbench": 86.0,
+        "ipibench": 10.872
+      },
+      "benchmark_values": {
+        "proactivevqa": {
+          "PAUC-F": 43.6,
+          "PAUC": 38.2
+        },
+        "omnimmi_pa": {
+          "F1": 64.0,
+          "First": 62.5
+        },
+        "interactionbench": {
+          "score": 40.5
+        },
+        "ovo_timing": {
+          "score": 17.9
+        },
+        "vispeak": {
+          "score": 43.8
+        },
+        "ovo_bench": null,
+        "streamingbench": {
+          "score": 86.0
+        },
+        "ovbench": null,
+        "odvbench": null,
+        "ipibench": {
+          "score": 10.872
+        }
+      }
+    },
+    {
+      "name": "Human reference",
+      "short": "Human",
+      "badge": "HUMAN",
+      "logo_color": "#9AA3AD",
+      "logo_size": [
+        40,
+        40
+      ],
+      "size": "—",
+      "scores": {
+        "interactionbench": 53.6
+      },
+      "benchmark_values": {
+        "proactivevqa": null,
+        "omnimmi_pa": null,
+        "interactionbench": {
+          "score": 53.6
+        },
+        "ovo_timing": null,
+        "vispeak": null,
+        "ovo_bench": null,
+        "streamingbench": null,
+        "ovbench": null,
+        "odvbench": null
+      },
+      "logo": "./assets/model-logos/chart/human-avatar.svg"
+    }
+  ],
+  "chart_notes": {
+    "paired_metrics": "ProactiveVQA keeps PAUC-F on the left and PAUC on the right. OmniMMI-PA keeps F1 on the left and First on the right. The optional ranking control changes group order only.",
+    "model_filter": "Only models with at least one reported value appear in each chart.",
+    "excluded_rows": [
+      "Qwen3.5-Base",
+      "Qwen3.6-Base",
+      "VideoChat-Live-T-4B",
+      "@VCLT4B@@",
+      "Qwen3-VL-Base"
+    ],
+    "homepage_order": [
+      "proactive",
+      "perception_memory"
+    ],
+    "visual_variant": "Logo-color bars use each model logo main color. Human reference is gray at 53.6 on InteractionBench.",
+    "ipibench": "IPIBench uses the selected inventory rows. GPT-Live-1.2 and LLaVA-OV 2.5 9B use subsets. Both LiveCue sizes are unreported.",
+    "ovo_bench": "OVO-Bench excludes HLD. The published LLaVA-OV 2.5 9B overall score includes HLD and is omitted."
+  },
+  "ranking_policy": {
+    "metric_aggregation": "For paired benchmarks, model score for rank is the mean of available metrics. ProactiveVQA uses PAUC-F and PAUC. OmniMMI-PA uses F1 and First.",
+    "missing_values": "A model is ranked only when it has at least one score for that benchmark. Average rank is computed over covered benchmarks and coverage is shown.",
+    "excluded_models": [
+      "Human reference",
+      "BLIP-Live-Qwen"
+    ],
+    "default_visible_rows": 7,
+    "exclusion_notes": {
+      "Human reference": "Reference row only. It is shown in InteractionBench charts but is not a model entry in the aggregate ranking.",
+      "BLIP-Live-Qwen": "Only ProactiveVQA is reported, so it stays in that benchmark chart and is omitted from the cross-benchmark ranking."
+    }
+  }
+}
