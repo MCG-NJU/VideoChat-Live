@@ -175,8 +175,8 @@
       ],
       "sort_metric": "score",
       "source": "research/ipibench_inventory_20261220/ipi_results_all_models.csv",
-      "note": "IPIBench uses the selected inventory rows. GPT-Live-1.2 and LLaVA-OV 2.5 9B use subsets. Both LiveCue sizes are unreported.",
-      "homepage_note": "GPT-Live-1.2 (Lite) and LLaVA-OV 2.5 9B (3,738 samples) use IPIBench subsets.",
+      "note": "IPIBench uses the selected inventory rows. GPT-Live-1.2 is reported on the Lite subset. LLaVA-OV 2.5 9B is shown at 10.872. Both LiveCue sizes are unreported.",
+      "homepage_note": "GPT-Live-1.2 is reported on the Lite subset.",
       "score_decimals": 3
     }
   ],
@@ -1438,7 +1438,7 @@
       "perception_memory"
     ],
     "visual_variant": "Logo-color bars use each model logo main color. Human reference is gray at 53.6 on InteractionBench.",
-    "ipibench": "IPIBench uses the selected inventory rows. GPT-Live-1.2 and LLaVA-OV 2.5 9B use subsets. Both LiveCue sizes are unreported.",
+    "ipibench": "IPIBench uses the selected inventory rows. GPT-Live-1.2 is reported on the Lite subset. LLaVA-OV 2.5 9B is shown at 10.872. Both LiveCue sizes are unreported.",
     "ovo_bench": "OVO-Bench excludes HLD. The published LLaVA-OV 2.5 9B overall score includes HLD and is omitted."
   },
   "ranking_policy": {
