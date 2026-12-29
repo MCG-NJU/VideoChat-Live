@@ -298,12 +298,13 @@ footer { border-top:1px solid var(--line); padding:23px 0 42px; display:flex; ju
 .author-person { white-space: nowrap; }
 .author-person a { color: var(--navy); text-decoration: none; border-bottom: 1px solid #b8cbd8; transition: color .16s, border-color .16s; }
 .author-person a:hover { color: var(--green); border-color: var(--green); }
-.author-person sup, .author-note sup { color: var(--green); font-size: 10px; font-weight: 800; }
+.author-person sup { font-size: 9px; font-weight: 800; vertical-align: super; }
+.author-person .equal-mark, .author-person .corresponding-mark, .author-note sup { color: var(--green); }
+.author-person .aff-marker { color: var(--muted); font-size: 8px; margin-left: 1px; }
 .author-rule { width: min(560px, 80%); margin: 23px auto 19px; border-top: 1px solid var(--line); }
-.affiliation-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 17px 20px; text-align: center; }
-.affiliation-grid div { min-width: 0; }
-.affiliation-grid strong { display: block; color: var(--ink); font-size: 11px; line-height: 1.35; }
-.affiliation-grid span { display: block; margin-top: 5px; color: var(--muted); font-size: 10px; line-height: 1.4; }
+.affiliation-line { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px 19px; color: var(--muted); font-size: 11px; line-height: 1.35; }
+.affiliation-item { white-space: nowrap; }
+.affiliation-item sup { color: var(--green); font-size: 8px; font-weight: 800; margin-right: 2px; }
 .author-note { margin: 19px 2px 0; color: var(--muted); font-size: 11px; text-align: center; }
 .citation-card { display: grid; grid-template-columns: minmax(0, .72fr) minmax(280px, 1.28fr); gap: 24px; align-items: center; margin-top: 31px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(135deg, #f7fbfd, #fff); }
 .citation-card .eyebrow { margin-bottom: 7px; }
@@ -320,7 +321,7 @@ footer { padding-top: 22px; }
 @media (max-width: 900px) {
   .authors { padding-top: 54px; }
   .author-panel { padding-inline: 24px; }
-  .affiliation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .affiliation-line { gap: 8px 16px; }
   .citation-card { grid-template-columns: 1fr; gap: 15px; }
 }
 @media (max-width: 600px) {
@@ -331,9 +332,7 @@ footer { padding-top: 22px; }
   .author-panel { padding: 23px 15px 20px; }
   .author-names { column-gap: 13px; row-gap: 9px; font-size: 13px; }
   .author-rule { margin: 19px auto 17px; }
-  .affiliation-grid { grid-template-columns: 1fr 1fr; gap: 15px 12px; }
-  .affiliation-grid strong { font-size: 10px; }
-  .affiliation-grid span { font-size: 9px; }
+  .affiliation-line { gap: 8px 13px; font-size: 10px; }
   .citation-card { margin-top: 24px; padding: 17px 15px; }
   .citation-card pre { max-height: 280px; font-size: 9.5px; }
 }
