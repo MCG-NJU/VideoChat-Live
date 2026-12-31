@@ -200,7 +200,7 @@ function setupPerformanceGroup(data, config) {
     const options = item.sort_options || [];
     const selectedSort = activeSort[item.id] || item.sort_metric;
     const request = ++chartRequest;
-    const note = item.homepage_note ? ` · ${item.homepage_note}` : '';
+    const note = item.chart_note ? ` · ${item.chart_note}` : '';
     const total = benchmarkScoredCount(data, item);
     const human = data.models.some(model => model.name === 'Human reference' && rankingValue(item, model) !== null);
     const selectedOption = options.find(option => option.metric === selectedSort);
