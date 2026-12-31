@@ -44,11 +44,11 @@ ProactiveVQA is reported as **PAUC-F / PAUC**. OmniMMI-PA is reported as **F1 / 
 
 | Model | Size | Interaction-<br>Bench | ProactiveVQA<br>PAUC-F / PAUC | OmniMMI&#8209;PA<br>F1 / First | OVO-Timing | ViSpeak | IPIBench |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **VideoChat-Live-Pro** | 35B&#8209;A3B | 56.0 | 59.0&nbsp;/&nbsp;54.4 | 75.8&nbsp;/&nbsp;76.5 | 55.7 | 75.7 | 24.1 |
-| **VideoChat-Live-4B** | 4B | 54.7 | 55.2&nbsp;/&nbsp;53.5 | 70.0&nbsp;/&nbsp;62.0 | 53.0 | 71.1 | 22.0 |
-| GPT-Live-1.2 | — | 52.8 | 51.6&nbsp;/&nbsp;51.1 | 65.7&nbsp;/&nbsp;62.5 | 46.6 | 61.4 | 26.0 |
+| **VideoChat-Live-Pro** | 35B&#8209;A3B | **56.0** | **59.0**&nbsp;/&nbsp;**54.4** | **75.8**&nbsp;/&nbsp;**76.5** | **55.7** | **75.7** | **24.1** |
+| **VideoChat-Live-4B** | 4B | **54.7** | **55.2**&nbsp;/&nbsp;**53.5** | **70.0**&nbsp;/&nbsp;62.0 | **53.0** | **71.1** | 22.0 |
+| GPT-Live-1.2 | — | 52.8 | 51.6&nbsp;/&nbsp;51.1 | 65.7&nbsp;/&nbsp;62.5 | 46.6 | 61.4 | **26.0** |
 | Inkling&nbsp;Interaction | 410B&#8209;A11.6B | 48.9 | —&nbsp;/&nbsp;52.3 | —&nbsp;/&nbsp;— | — | — | — |
-| MOSS-VL-Realtime | 11B | 40.5 | 40.7&nbsp;/&nbsp;43.9 | 62.4&nbsp;/&nbsp;63.5 | 30.9 | 46.0 | 11.7 |
+| MOSS-VL-Realtime | 11B | 40.5 | 40.7&nbsp;/&nbsp;43.9 | 62.4&nbsp;/&nbsp;**63.5** | 30.9 | 46.0 | 11.7 |
 | LiveCue | 35B&#8209;A3B | 43.8 | 30.5&nbsp;/&nbsp;48.9 | 39.7&nbsp;/&nbsp;40.5 | 32.3 | 55.6 | — |
 | OneStreamer | 4B | 38.2 | 38.8&nbsp;/&nbsp;39.1 | 47.6&nbsp;/&nbsp;43.0 | 29.0 | 60.5 | 16.3 |
 
@@ -56,14 +56,13 @@ ProactiveVQA is reported as **PAUC-F / PAUC**. OmniMMI-PA is reported as **F1 / 
 
 | Model | Size | OVO-Bench<br>w/o HLD | StreamingBench<br>Real-Time | OVBench | ODVBench |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **VideoChat-Live-Pro** | 35B&#8209;A3B | 75.3 | 89.9 | 73.0 | 78.3 |
-| **VideoChat-Live-4B** | 4B | 71.3 | 87.1 | 69.0 | 76.2 |
+| **VideoChat-Live-Pro** | 35B&#8209;A3B | **75.3** | **89.9** | **73.0** | **78.3** |
+| **VideoChat-Live-4B** | 4B | **71.3** | **87.1** | **69.0** | **76.2** |
 | OneStreamer | 4B | 68.5 | 86.9 | 66.8 | 71.3 |
 | LLaVA-OV&nbsp;2.5&nbsp;9B | 9B | 69.1 | 86.0 | 60.2 | 60.5 |
 | ALIVE | 8B | 66.5 | 86.5 | 62.2 | 60.0 |
 | JoyAI-VL-Interaction | 8B | 63.4 | 82.7 | 62.3 | 68.6 |
 | LLaVA-OV&nbsp;2.5&nbsp;4B | 4B | 68.0 | 85.3 | 58.5 | 62.0 |
-
 ## Models
 
 | Model | Size | Link |
