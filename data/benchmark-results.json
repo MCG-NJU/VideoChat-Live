@@ -127,7 +127,8 @@
       ],
       "sort_metric": "score",
       "source": "Feishu main table, revision 605",
-      "sort_options": []
+      "sort_options": [],
+      "chart_title": "OVO-Bench (w/o HLD)"
     },
     {
       "id": "streamingbench",
@@ -139,7 +140,8 @@
       ],
       "sort_metric": "score",
       "source": "Feishu main table, revision 605",
-      "sort_options": []
+      "sort_options": [],
+      "tab_title": "StreamingBench"
     },
     {
       "id": "ovbench",
