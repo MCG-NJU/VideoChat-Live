@@ -1,0 +1,5 @@
+# Optional fast serving path. Install a CUDA-matched PyTorch build first.
+vllm>=0.24,<0.25
+transformers>=5.9,<5.11
+Pillow>=10.0
+opencv-python-headless>=4.9
