@@ -1,0 +1,8 @@
+# Install a CUDA-matched torch wheel before this file.
+transformers>=5.9,<5.11
+accelerate>=1.2
+numpy>=1.26
+Pillow>=10.0
+opencv-python-headless>=4.9
+PyYAML>=6.0
+tqdm>=4.66
