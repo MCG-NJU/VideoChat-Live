@@ -6,8 +6,8 @@ is reached.  Explicit question turns are pinned in their original order and
 do not consume the ordinary-turn budget.
 
 The public Hugging Face adapter rebuilds the retained prompt on every call.
-The internal vLLM deployment can add cross-request prefix KV reuse behind the
-same policy interface.
+The vLLM adapter can add cross-request prefix KV reuse behind the same policy
+interface.
 """
 
 from __future__ import annotations
