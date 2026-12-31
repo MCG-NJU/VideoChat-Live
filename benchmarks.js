@@ -174,6 +174,8 @@ function setupPerformanceGroup(data, config) {
   const activeSort = {};
   const resetScroll = setupChartScroll(chart);
   let activeView = 'summary';
+  let chartRequest = 0;
+  let chartPreloader = null;
 
   tabs.innerHTML = views.map(view => `<button class="performance-tab" type="button" role="tab" aria-controls="${view.id === 'summary' ? summary.id : chartView.id}" data-view="${view.id}">${view.title}</button>`).join('');
   const tabButtons = [...tabs.querySelectorAll('.performance-tab')];
@@ -197,17 +199,39 @@ function setupPerformanceGroup(data, config) {
   function renderChart(item) {
     const options = item.sort_options || [];
     const selectedSort = activeSort[item.id] || item.sort_metric;
-    title.textContent = item.title;
+    const request = ++chartRequest;
     const note = item.homepage_note ? ` · ${item.homepage_note}` : '';
     const total = benchmarkScoredCount(data, item);
     const human = data.models.some(model => model.name === 'Human reference' && rankingValue(item, model) !== null);
-    count.textContent = human ? `${total - 1} models + human reference${note}` : `${total} models${note}`;
     const selectedOption = options.find(option => option.metric === selectedSort);
     const suffix = selectedOption?.suffix || '';
-    chart.src = `charts/benchmarks/${item.id}${suffix}.svg`;
-    chart.closest('.chart-link').href = chart.src;
-    chart.alt = `${item.title} scores${selectedOption ? ` sorted by ${selectedOption.label}` : ''}. Open full-size chart in a new tab.`;
+    const src = `charts/benchmarks/${item.id}${suffix}.svg`;
+    const chartLink = chart.closest('.chart-link');
+    title.textContent = item.title;
+    count.textContent = human ? `${total - 1} models + human reference${note}` : `${total} models${note}`;
+    chartLink.href = src;
+    chartLink.classList.add('is-loading');
+    chartLink.setAttribute('aria-busy', 'true');
+    chart.alt = `Loading ${item.title} chart`;
     resetScroll(item.metrics.length > 1);
+
+    if (chartPreloader) {
+      chartPreloader.onload = null;
+      chartPreloader.onerror = null;
+    }
+    const preloader = new Image();
+    chartPreloader = preloader;
+    const finish = ok => {
+      if (request !== chartRequest) return;
+      chart.src = src;
+      chart.alt = `${item.title} scores${selectedOption ? ` sorted by ${selectedOption.label}` : ''}. Open full-size chart in a new tab.`;
+      chartLink.classList.remove('is-loading');
+      chartLink.removeAttribute('aria-busy');
+      if (!ok) chart.alt = `${item.title} chart could not be preloaded. Open full-size chart in a new tab.`;
+    };
+    preloader.onload = () => finish(true);
+    preloader.onerror = () => finish(false);
+    preloader.src = src;
 
     if (options.length > 1) {
       sortControls.innerHTML = '<span>Sort by</span>' + options.map(option => `<button class="benchmark-sort-tab ${option.metric === selectedSort ? 'active' : ''}" type="button" aria-pressed="${option.metric === selectedSort}" data-sort-metric="${option.metric}">${option.label}</button>`).join('');
