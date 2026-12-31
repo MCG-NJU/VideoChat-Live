@@ -42,15 +42,15 @@ The tables below show the seven models selected for each group. Our released che
 
 ProactiveVQA is reported as **PAUC-F / PAUC**. OmniMMI-PA is reported as **F1 / First-hit accuracy**.
 
-| Model | Size | Interaction-<br>Bench | ProactiveVQA<br>PAUC-F / PAUC | OmniMMI-PA<br>F1 / First | OVO-Timing | ViSpeak | IPIBench |
+| Model | Size | Interaction-<br>Bench | ProactiveVQA<br>PAUC-F / PAUC | OmniMMI&#8209;PA<br>F1 / First | OVO-Timing | ViSpeak | IPIBench |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **VideoChat-Live-Pro** | 35B-A3B | 56.0 | 59.0 / 54.4 | 75.8 / 76.5 | 55.7 | 75.7 | 24.063 |
-| **VideoChat-Live-4B** | 4B | 54.7 | 55.2 / 53.5 | 70.0 / 62.0 | 53.0 | 71.1 | 22.000 |
-| GPT-Live-1.2 | — | 52.8 | 51.6 / 51.1 | 65.7 / 62.5 | 46.6 | 61.4 | 26.049 |
-| Inkling&nbsp;Interaction | 410B-A11.6B | 48.9 | — / 52.3 | — / — | — | — | — |
-| MOSS-VL-Realtime | 11B | 40.5 | 40.7 / 43.9 | 62.4 / 63.5 | 30.9 | 46.0 | 11.718 |
-| LiveCue | 35B-A3B | 43.8 | 30.5 / 48.9 | 39.7 / 40.5 | 32.3 | 55.6 | — |
-| OneStreamer | 4B | 38.2 | 38.8 / 39.1 | 47.6 / 43.0 | 29.0 | 60.5 | 16.251 |
+| **VideoChat-Live-Pro** | 35B-A3B | 56.0 | 59.0&nbsp;/&nbsp;54.4 | 75.8&nbsp;/&nbsp;76.5 | 55.7 | 75.7 | 24.1 |
+| **VideoChat-Live-4B** | 4B | 54.7 | 55.2&nbsp;/&nbsp;53.5 | 70.0&nbsp;/&nbsp;62.0 | 53.0 | 71.1 | 22.0 |
+| GPT-Live-1.2 | — | 52.8 | 51.6&nbsp;/&nbsp;51.1 | 65.7&nbsp;/&nbsp;62.5 | 46.6 | 61.4 | 26.0 |
+| Inkling&nbsp;Interaction | 410B-A11.6B | 48.9 | —&nbsp;/&nbsp;52.3 | —&nbsp;/&nbsp;— | — | — | — |
+| MOSS-VL-Realtime | 11B | 40.5 | 40.7&nbsp;/&nbsp;43.9 | 62.4&nbsp;/&nbsp;63.5 | 30.9 | 46.0 | 11.7 |
+| LiveCue | 35B-A3B | 43.8 | 30.5&nbsp;/&nbsp;48.9 | 39.7&nbsp;/&nbsp;40.5 | 32.3 | 55.6 | — |
+| OneStreamer | 4B | 38.2 | 38.8&nbsp;/&nbsp;39.1 | 47.6&nbsp;/&nbsp;43.0 | 29.0 | 60.5 | 16.3 |
 
 ### Perception & memory
 
