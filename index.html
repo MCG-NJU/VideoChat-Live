@@ -21,22 +21,28 @@
         <img class="hero-logo" src="assets/logo.png" alt="">
         <h1 id="page-title">VideoChat-Live:<br><span>Proactive Intelligence</span><br>in Full-Duplex Streaming<br>Video Interaction</h1>
         <div class="resource-links" aria-label="Project resources">
-          <a class="resource-button resource-muted" href="https://github.com/MCG-NJU/VideoChat-Live" target="_blank" rel="noopener">
-            <span>Code</span><small>private for now</small>
+          <a class="resource-button resource-muted resource-with-icon" href="https://github.com/MCG-NJU/VideoChat-Live" target="_blank" rel="noopener" aria-label="Code on GitHub">
+            <img class="resource-icon github-icon" src="assets/github-mark.svg" alt="">
+            <span>Code</span>
           </a>
           <a class="resource-button resource-muted" href="#citation" aria-disabled="true">
-            <span>Paper</span><small>coming soon</small>
+            <span>Technical report</span><small>coming soon</small>
           </a>
-          <a class="resource-button resource-muted" href="#model" aria-disabled="true">
-            <span>Model</span><small>coming soon</small>
+          <a class="resource-button resource-muted resource-with-icon" href="https://huggingface.co/yyd7/VideoChat-Live-Pro" target="_blank" rel="noopener" aria-label="VideoChat-Live Pro on Hugging Face">
+            <img class="resource-icon" src="assets/huggingface-mark.png" alt="">
+            <span>Model</span>
           </a>
         </div>
       </div>
       <div class="hero-card">
         <div class="card-video">
-          <video controls playsinline preload="metadata" aria-label="VideoChat-Live demo"
+          <video id="hero-demo-video" controls playsinline preload="metadata" aria-label="VideoChat-Live Proactive Interaction demo"
                  poster="demo/out/videochat-live-preview-cover.png"
                  src="demo/out/videochat-live-preview.mp4"></video>
+        </div>
+        <div class="demo-switcher" role="group" aria-label="Demo views">
+          <button class="demo-switch active" type="button" data-demo="proactive" aria-pressed="true">Proactive Interaction</button>
+          <button class="demo-switch" type="button" data-demo="skydive" aria-pressed="false">Skydive Style</button>
         </div>
       </div>
     </section>
@@ -116,6 +122,65 @@
         </div>
       </section>
     </section>
+
+    <section id="core-technology" class="core-tech wrap" aria-labelledby="core-tech-title">
+      <div class="core-tech-intro">
+        <p class="eyebrow">How it works</p>
+        <h2 id="core-tech-title">Core technology</h2>
+        <p>Three connected directions shape the VideoChat-Live system, from full-duplex supervision to proactive reinforcement learning and realtime computer use.</p>
+      </div>
+      <div class="core-tech-tabs" role="tablist" aria-label="Core technology views">
+        <button id="tech-tab-streaming-sft" class="core-tech-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="tech-streaming-sft" data-tech-view="streaming-sft">Streaming-SFT</button>
+        <button id="tech-tab-streaming-rl" class="core-tech-tab" type="button" role="tab" aria-selected="false" aria-controls="tech-streaming-rl" data-tech-view="streaming-rl" tabindex="-1">Streaming-RL</button>
+        <button id="tech-tab-realtime-cua" class="core-tech-tab" type="button" role="tab" aria-selected="false" aria-controls="tech-realtime-cua" data-tech-view="realtime-cua" tabindex="-1">Realtime CUA</button>
+      </div>
+      <div class="core-tech-stage">
+        <article id="tech-streaming-sft" class="core-tech-view is-active" role="tabpanel" aria-labelledby="tech-tab-streaming-sft">
+          <div class="tech-copy">
+            <p class="tech-kicker">Full-duplex supervision</p>
+            <h3>Teach the model to keep watching while it speaks.</h3>
+            <p>Streaming-SFT treats a complete response as one unit. A start-anchor silent budget separates the decision to speak from continuation, while continuation-state downweighting keeps long answers from overwhelming the first opening decision.</p>
+            <ul class="tech-points">
+              <li><strong>Start-anchor budget</strong><span>Silent steps are counted from the response start.</span></li>
+              <li><strong>Continuation-aware loss</strong><span>Later fragments keep the answer coherent without being mistaken for new alerts.</span></li>
+            </ul>
+          </div>
+          <figure class="tech-figure tech-figure-sft">
+            <img src="charts/w_dstl.png" alt="Weighted Duplex State Transition Learning, with silence and response states across a streaming reply">
+          </figure>
+        </article>
+        <article id="tech-streaming-rl" class="core-tech-view" role="tabpanel" aria-labelledby="tech-tab-streaming-rl" hidden>
+          <div class="tech-copy tech-copy-wide">
+            <p class="tech-kicker">Quality-weighted temporal matching</p>
+            <h3>Optimize when to speak, how much to say and when to stay quiet.</h3>
+            <p>Streaming-RL merges continuation fragments into complete replies, then applies a quality-weighted one-to-one match against time-windowed targets. The same reward balances misses, duplicate alerts, timing and response quality.</p>
+            <ul class="tech-points">
+              <li><strong>Complete-reply matching</strong><span>Continuation fragments do not count as repeated reminders.</span></li>
+              <li><strong>F<sub>q</sub> reward</strong><span>Timing, content, recall and redundancy are optimized together.</span></li>
+            </ul>
+          </div>
+          <figure class="tech-figure">
+            <img src="charts/rl_method_figure.png" alt="Streaming-RL method overview with rollout sampling, quality-weighted one-to-one matching and GRPO update">
+          </figure>
+        </article>
+        <article id="tech-realtime-cua" class="core-tech-view" role="tabpanel" aria-labelledby="tech-tab-realtime-cua" hidden>
+          <div class="tech-copy tech-copy-wide">
+            <p class="tech-kicker">Realtime computer use</p>
+            <h3>Bring proactive streaming interaction into the desktop.</h3>
+            <p>Realtime CUA extends the observe–decide–respond loop from streaming video to live interfaces. The model keeps a compact visual history, emits one atomic action and checks the updated screen on the next tick.</p>
+            <ul class="tech-points">
+              <li><strong>Visual memory</strong><span>Recent screenshots and actions stay available as the interface changes.</span></li>
+              <li><strong>Atomic actions</strong><span>Click, type, wait or finish one grounded step at a time.</span></li>
+              <li><strong>Fast feedback</strong><span>Each action is followed by a fresh screen observation.</span></li>
+            </ul>
+            <p class="tech-coming tech-coming-positive">VideoChat-Live-CUA checkpoint coming soon.</p>
+          </div>
+          <figure class="tech-figure tech-figure-cua">
+            <img src="charts/realtime_cua.png" alt="Realtime CUA with visual memory, atomic actions and updated-screen feedback">
+          </figure>
+        </article>
+      </div>
+    </section>
   </main>
 
   <section id="authors" class="authors wrap" aria-labelledby="authors-title">
@@ -182,6 +247,8 @@
 
   <footer class="wrap"><span>VideoChat-Live</span></footer>
   <script src="benchmarks.js"></script>
+  <script src="core-tech.js"></script>
+  <script src="demo-switcher.js"></script>
   <script src="citation.js"></script>
 </body>
 </html>

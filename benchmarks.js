@@ -1,4 +1,4 @@
-const benchmarkFile = './data/benchmark-results.json';
+const benchmarkFile = 'data/benchmark-results.json';
 
 function rankingValue(benchmark, model) {
   const values = model.benchmark_values?.[benchmark.id];
@@ -204,7 +204,7 @@ function setupPerformanceGroup(data, config) {
     count.textContent = human ? `${total - 1} models + human reference${note}` : `${total} models${note}`;
     const selectedOption = options.find(option => option.metric === selectedSort);
     const suffix = selectedOption?.suffix || '';
-    chart.src = `./charts/benchmarks/${item.id}${suffix}.svg`;
+    chart.src = `charts/benchmarks/${item.id}${suffix}.svg`;
     chart.closest('.chart-link').href = chart.src;
     chart.alt = `${item.title} scores${selectedOption ? ` sorted by ${selectedOption.label}` : ''}. Open full-size chart in a new tab.`;
     resetScroll(item.metrics.length > 1);

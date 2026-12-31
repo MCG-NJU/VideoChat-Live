@@ -1,6 +1,6 @@
 {
   "title": "VideoChat-Live benchmark result charts",
-  "source": "Feishu MLIkwbgpZiqnoHkqbtlc4wEznHd, revision 604 and data/ipibench-results.json",
+  "source": "Feishu MLIkwbgpZiqnoHkqbtlc4wEznHd, revision 605 and data/ipibench-results.json",
   "excluded": [
     "Qwen3.5-Base",
     "Qwen3.6-Base",
@@ -43,7 +43,7 @@
         "PAUC"
       ],
       "sort_metric": "PAUC-F",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": [
         {
           "label": "PAUC-F",
@@ -67,7 +67,7 @@
         "First"
       ],
       "sort_metric": "F1",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": [
         {
           "label": "F1",
@@ -90,7 +90,7 @@
         "score"
       ],
       "sort_metric": "score",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": []
     },
     {
@@ -102,7 +102,7 @@
         "score"
       ],
       "sort_metric": "score",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": []
     },
     {
@@ -114,7 +114,7 @@
         "score"
       ],
       "sort_metric": "score",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": []
     },
     {
@@ -126,7 +126,7 @@
         "score"
       ],
       "sort_metric": "score",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": []
     },
     {
@@ -138,7 +138,7 @@
         "score"
       ],
       "sort_metric": "score",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": []
     },
     {
@@ -150,7 +150,7 @@
         "score"
       ],
       "sort_metric": "score",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": []
     },
     {
@@ -162,7 +162,7 @@
         "score"
       ],
       "sort_metric": "score",
-      "source": "Feishu main table, revision 604",
+      "source": "Feishu main table, revision 605",
       "sort_options": []
     },
     {
@@ -188,7 +188,7 @@
       "group": "open",
       "badge": "MAGE",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/microsoft-window.png",
+      "logo": "assets/model-logos/chart/microsoft-window.png",
       "logo_color": "#00A4EF",
       "logo_size": [
         40,
@@ -248,11 +248,11 @@
     {
       "name": "VideoChat3",
       "short": "VideoChat3",
-      "score": 23.3,
+      "score": 31.8,
       "group": "open",
       "badge": "VC3",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/videochat3-local.png",
+      "logo": "assets/model-logos/chart/videochat3-local.png",
       "logo_color": "#6C9F48",
       "logo_size": [
         40,
@@ -261,16 +261,16 @@
       "size": "4B",
       "scores": {
         "proactivevqa": {
-          "PAUC-F": 29.8,
-          "PAUC": 28.3
+          "PAUC-F": 35.5,
+          "PAUC": 32.8
         },
         "omnimmi_pa": {
-          "F1": 36.5,
-          "First": 37.5
+          "F1": 31.2,
+          "First": 31.0
         },
-        "interactionbench": 23.3,
-        "ovo_timing": 8.1,
-        "vispeak": 3.9,
+        "interactionbench": 31.8,
+        "ovo_timing": 14.7,
+        "vispeak": 19.3,
         "ovo_bench": 59.6,
         "streamingbench": 81.9,
         "ovbench": 62.5,
@@ -278,21 +278,21 @@
       },
       "benchmark_values": {
         "proactivevqa": {
-          "PAUC-F": 29.8,
-          "PAUC": 28.3
+          "PAUC-F": 35.5,
+          "PAUC": 32.8
         },
         "omnimmi_pa": {
-          "F1": 36.5,
-          "First": 37.5
+          "F1": 31.2,
+          "First": 31.0
         },
         "interactionbench": {
-          "score": 23.3
+          "score": 31.8
         },
         "ovo_timing": {
-          "score": 8.1
+          "score": 14.7
         },
         "vispeak": {
-          "score": 3.9
+          "score": 19.3
         },
         "ovo_bench": {
           "score": 59.6
@@ -318,7 +318,7 @@
       "group": "open",
       "badge": "JOY",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/joyai-local.png",
+      "logo": "assets/model-logos/chart/joyai-local.png",
       "logo_color": "#D65C63",
       "logo_size": [
         40,
@@ -384,7 +384,7 @@
       "group": "open",
       "badge": "A8",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/aura-mascot.png",
+      "logo": "assets/model-logos/chart/aura-mascot.png",
       "logo_color": "#67C9D4",
       "logo_size": [
         40,
@@ -451,7 +451,7 @@
       "group": "open",
       "badge": "V",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/ant-icon.png",
+      "logo": "assets/model-logos/chart/ant-icon.png",
       "logo_color": "#128FEF",
       "logo_size": [
         40,
@@ -499,13 +499,36 @@
       }
     },
     {
+      "name": "Realtime-Venus-Omni-1.5",
+      "short": "Venus 1.5",
+      "size": "1.5",
+      "group": "open",
+      "badge": "V1.5",
+      "color": "#0C2B56",
+      "logo": "assets/model-logos/chart/ant-icon.png",
+      "logo_color": "#128FEF",
+      "logo_size": [
+        40,
+        40
+      ],
+      "ranking_excluded": true,
+      "benchmark_values": {
+        "interactionbench": {
+          "score": 45.1
+        }
+      },
+      "scores": {
+        "interactionbench": 45.1
+      }
+    },
+    {
       "name": "Sage-Interaction",
       "short": "Sage",
       "score": 36.6,
       "group": "open",
       "badge": "SAGE",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/sage-user.png",
+      "logo": "assets/model-logos/chart/sage-user.png",
       "logo_color": "#27498A",
       "logo_size": [
         40,
@@ -559,7 +582,7 @@
       "group": "open",
       "badge": "MINI",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/modelbest-icon.png",
+      "logo": "assets/model-logos/chart/modelbest-icon.png",
       "logo_color": "#2945A3",
       "logo_size": [
         40,
@@ -613,7 +636,7 @@
       "group": "open",
       "badge": "MOSS",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/moss-icon.png",
+      "logo": "assets/model-logos/chart/moss-icon.png",
       "logo_color": "#66B9C5",
       "logo_size": [
         40,
@@ -704,7 +727,7 @@
       },
       "ranking_excluded": true,
       "ranking_exclusion_reason": "Only one reported benchmark result. Keep it in its ProactiveVQA chart and omit it from cross-benchmark rankings.",
-      "logo": "./assets/model-logos/chart/salesforce-ai-research.png"
+      "logo": "assets/model-logos/chart/salesforce-ai-research.png"
     },
     {
       "name": "LLaVA-OV 2.5 4B",
@@ -770,7 +793,7 @@
           "score": 13.817403
         }
       },
-      "logo": "./assets/model-logos/chart/glint-lab.png",
+      "logo": "assets/model-logos/chart/glint-lab.png",
       "table_name": "LLaVA-OV 2.5"
     },
     {
@@ -780,7 +803,7 @@
       "group": "open",
       "badge": "A2",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/aura-mascot.png",
+      "logo": "assets/model-logos/chart/aura-mascot.png",
       "logo_color": "#67C9D4",
       "logo_size": [
         40,
@@ -846,7 +869,7 @@
       "group": "open",
       "badge": "ALIVE",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/alive-icon.png",
+      "logo": "assets/model-logos/chart/alive-icon.png",
       "logo_color": "#183D7A",
       "logo_size": [
         40,
@@ -912,7 +935,7 @@
       "group": "open",
       "badge": "ONE",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/onestreamer-official.png",
+      "logo": "assets/model-logos/chart/onestreamer-official.png",
       "logo_color": "#1279D7",
       "logo_size": [
         40,
@@ -978,7 +1001,7 @@
       "group": "closed",
       "badge": "INK",
       "color": "#F6921E",
-      "logo": "./assets/model-logos/chart/thinking-machines.png",
+      "logo": "assets/model-logos/chart/thinking-machines.png",
       "logo_color": "#7A6F9B",
       "logo_size": [
         68,
@@ -1014,7 +1037,7 @@
       "group": "closed",
       "badge": "G",
       "color": "#F6921E",
-      "logo": "./assets/model-logos/chart/gemini-official.png",
+      "logo": "assets/model-logos/chart/gemini-official.png",
       "logo_color": "#4285F4",
       "logo_size": [
         38,
@@ -1050,7 +1073,7 @@
       "group": "closed",
       "badge": "GPT",
       "color": "#F6921E",
-      "logo": "./assets/model-logos/chart/openai-gpt-official.png",
+      "logo": "assets/model-logos/chart/openai-gpt-official.png",
       "logo_color": "#111827",
       "logo_size": [
         40,
@@ -1104,7 +1127,7 @@
       "group": "ours",
       "badge": "4B",
       "color": "#4F9A63",
-      "logo": "./assets/model-logos/chart/videochat-live-official.png",
+      "logo": "assets/model-logos/chart/videochat-live-official.png",
       "logo_color": "#4F9A63",
       "logo_size": [
         40,
@@ -1170,7 +1193,7 @@
       "group": "ours",
       "badge": "PRO",
       "color": "#4F9A63",
-      "logo": "./assets/model-logos/chart/videochat-live-official.png",
+      "logo": "assets/model-logos/chart/videochat-live-official.png",
       "logo_color": "#4F9A63",
       "logo_size": [
         40,
@@ -1237,7 +1260,7 @@
       "group": "open",
       "badge": "LC",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/livecue_mark.svg",
+      "logo": "assets/model-logos/chart/livecue_mark.svg",
       "logo_color": "#4E8A64",
       "logo_size": [
         40,
@@ -1290,7 +1313,7 @@
       "group": "open",
       "badge": "LC",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/livecue_mark.svg",
+      "logo": "assets/model-logos/chart/livecue_mark.svg",
       "logo_color": "#4E8A64",
       "logo_size": [
         40,
@@ -1343,7 +1366,7 @@
       "group": "open",
       "badge": "LLaVA",
       "color": "#0C2B56",
-      "logo": "./assets/model-logos/chart/glint-lab.png",
+      "logo": "assets/model-logos/chart/glint-lab.png",
       "logo_color": "#C653B2",
       "logo_size": [
         40,
@@ -1420,7 +1443,7 @@
         "ovbench": null,
         "odvbench": null
       },
-      "logo": "./assets/model-logos/chart/human-avatar.svg"
+      "logo": "assets/model-logos/chart/human-avatar.svg"
     }
   ],
   "chart_notes": {
