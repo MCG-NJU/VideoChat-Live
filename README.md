@@ -36,23 +36,33 @@ VideoChat-Live is a full-duplex streaming video LLM for proactive interaction. I
 
 ## Main Results
 
-The compact tables below report our two released checkpoints. The complete benchmark breakdown, comparison models, ranking tables, and interactive charts are available on the [project homepage](https://mcg-nju.github.io/VideoChat-Live/).
+The tables below show the seven models selected for each group. Our released checkpoints are highlighted. See the [project homepage](https://mcg-nju.github.io/VideoChat-Live/) for the complete comparison, full benchmark results, and interactive charts.
 
 ### Proactive response
 
-ProactiveVQA is shown as **PAUC-F / PAUC**. OmniMMI-PA is shown as **F1 / First-hit accuracy**.
+ProactiveVQA is reported as **PAUC-F / PAUC**. OmniMMI-PA is reported as **F1 / First-hit accuracy**.
 
-| Model | Size | Scores |
-| --- | ---: | --- |
-| **VideoChat-Live-Pro** | 35B-A3B | **ProactiveVQA** 59.0 / 54.4 · **OmniMMI-PA** 75.8 / 76.5 · **InteractionBench** 56.0 · **OVO-Timing** 55.7 · **ViSpeak** 75.7 · **IPIBench** 24.063 |
-| **VideoChat-Live-4B** | 4B | **ProactiveVQA** 55.2 / 53.5 · **OmniMMI-PA** 70.0 / 62.0 · **InteractionBench** 54.7 · **OVO-Timing** 53.0 · **ViSpeak** 71.1 · **IPIBench** 22.000 |
+| Model | Size | Interaction-<br>Bench | ProactiveVQA<br>PAUC-F / PAUC | OmniMMI-PA<br>F1 / First | OVO-Timing | ViSpeak | IPIBench |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **VideoChat-Live-Pro** | 35B-A3B | 56.0 | 59.0 / 54.4 | 75.8 / 76.5 | 55.7 | 75.7 | 24.063 |
+| **VideoChat-Live-4B** | 4B | 54.7 | 55.2 / 53.5 | 70.0 / 62.0 | 53.0 | 71.1 | 22.000 |
+| GPT-Live-1.2 | — | 52.8 | 51.6 / 51.1 | 65.7 / 62.5 | 46.6 | 61.4 | 26.049 |
+| Inkling&nbsp;Interaction | 410B-A11.6B | 48.9 | — / 52.3 | — / — | — | — | — |
+| MOSS-VL-Realtime | 11B | 40.5 | 40.7 / 43.9 | 62.4 / 63.5 | 30.9 | 46.0 | 11.718 |
+| LiveCue | 35B-A3B | 43.8 | 30.5 / 48.9 | 39.7 / 40.5 | 32.3 | 55.6 | — |
+| OneStreamer | 4B | 38.2 | 38.8 / 39.1 | 47.6 / 43.0 | 29.0 | 60.5 | 16.251 |
 
 ### Perception & memory
 
-| Model | Size | Scores |
-| --- | ---: | --- |
-| **VideoChat-Live-Pro** | 35B-A3B | **OVO-Bench (w/o HLD)** 75.3 · **StreamingBench** 89.9 · **OVBench** 73.0 · **ODVBench** 78.3 |
-| **VideoChat-Live-4B** | 4B | **OVO-Bench (w/o HLD)** 71.3 · **StreamingBench** 87.1 · **OVBench** 69.0 · **ODVBench** 76.2 |
+| Model | Size | OVO-Bench<br>w/o HLD | StreamingBench<br>Real-Time | OVBench | ODVBench |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **VideoChat-Live-Pro** | 35B-A3B | 75.3 | 89.9 | 73.0 | 78.3 |
+| **VideoChat-Live-4B** | 4B | 71.3 | 87.1 | 69.0 | 76.2 |
+| OneStreamer | 4B | 68.5 | 86.9 | 66.8 | 71.3 |
+| LLaVA-OV&nbsp;2.5&nbsp;9B | 9B | 69.1 | 86.0 | 60.2 | 60.5 |
+| ALIVE | 8B | 66.5 | 86.5 | 62.2 | 60.0 |
+| JoyAI-VL-Interaction | 8B | 63.4 | 82.7 | 62.3 | 68.6 |
+| LLaVA-OV&nbsp;2.5&nbsp;4B | 4B | 68.0 | 85.3 | 58.5 | 62.0 |
 
 ## Models
 
