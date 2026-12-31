@@ -754,9 +754,9 @@
         "interactionbench": 36.9,
         "ovo_timing": 22.4,
         "vispeak": 27.0,
-        "ovo_bench": 68.9,
+        "ovo_bench": 68.0,
         "streamingbench": 85.3,
-        "ovbench": 47.5,
+        "ovbench": 58.5,
         "odvbench": 62.0
       },
       "benchmark_values": {
@@ -778,13 +778,13 @@
           "score": 27.0
         },
         "ovo_bench": {
-          "score": 68.9
+          "score": 68.0
         },
         "streamingbench": {
           "score": 85.3
         },
         "ovbench": {
-          "score": 47.5
+          "score": 58.5
         },
         "odvbench": {
           "score": 62.0
@@ -1386,7 +1386,10 @@
         "ovo_timing": 17.9,
         "vispeak": 43.8,
         "streamingbench": 86.0,
-        "ipibench": 10.872
+        "ipibench": 10.872,
+        "ovo_bench": 69.1,
+        "ovbench": 60.2,
+        "odvbench": 60.5
       },
       "benchmark_values": {
         "proactivevqa": {
@@ -1406,12 +1409,18 @@
         "vispeak": {
           "score": 43.8
         },
-        "ovo_bench": null,
+        "ovo_bench": {
+          "score": 69.1
+        },
         "streamingbench": {
           "score": 86.0
         },
-        "ovbench": null,
-        "odvbench": null,
+        "ovbench": {
+          "score": 60.2
+        },
+        "odvbench": {
+          "score": 60.5
+        },
         "ipibench": {
           "score": 10.872
         }
@@ -1462,7 +1471,7 @@
     ],
     "visual_variant": "Logo-color bars use each model logo main color. Human reference is gray at 53.6 on InteractionBench.",
     "ipibench": "IPIBench uses the selected inventory rows. GPT-Live-1.2 is reported on the Lite subset. LLaVA-OV 2.5 9B is shown at 10.872. Both LiveCue sizes are unreported.",
-    "ovo_bench": "OVO-Bench excludes HLD. The published LLaVA-OV 2.5 9B overall score includes HLD and is omitted."
+    "ovo_bench": "OVO-Bench excludes HLD. LLaVA-OV 2.5 9B uses the reported w/o-HLD value 69.1; the published overall score 72.0 is omitted."
   },
   "ranking_policy": {
     "metric_aggregation": "For paired benchmarks, model score for rank is the mean of available metrics. ProactiveVQA uses PAUC-F and PAUC. OmniMMI-PA uses F1 and First.",
