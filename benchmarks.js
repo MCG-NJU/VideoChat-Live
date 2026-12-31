@@ -170,7 +170,7 @@ function setupPerformanceGroup(data, config) {
   if (!group || !tabs || !summary || !chartView || !title || !count || !chart || !sortControls) return;
 
   const benchmarks = group.benchmarks.map(id => data.benchmarks.find(item => item.id === id)).filter(Boolean);
-  const views = [{ id: 'summary', title: 'Overview' }, ...benchmarks.map(item => ({ id: item.id, title: item.title }))];
+  const views = [{ id: 'summary', title: 'Overview' }, ...benchmarks.map(item => ({ id: item.id, title: item.tab_title || item.title }))];
   const activeSort = {};
   const resetScroll = setupChartScroll(chart);
   let activeView = 'summary';
@@ -207,12 +207,13 @@ function setupPerformanceGroup(data, config) {
     const suffix = selectedOption?.suffix || '';
     const src = `charts/benchmarks/${item.id}${suffix}.svg`;
     const chartLink = chart.closest('.chart-link');
-    title.textContent = item.title;
+    const chartTitle = item.chart_title || item.title;
+    title.textContent = chartTitle;
     count.textContent = human ? `${total - 1} models + human reference${note}` : `${total} models${note}`;
     chartLink.href = src;
     chartLink.classList.add('is-loading');
     chartLink.setAttribute('aria-busy', 'true');
-    chart.alt = `Loading ${item.title} chart`;
+    chart.alt = `Loading ${chartTitle} chart`;
     resetScroll(item.metrics.length > 1);
 
     if (chartPreloader) {
@@ -224,10 +225,10 @@ function setupPerformanceGroup(data, config) {
     const finish = ok => {
       if (request !== chartRequest) return;
       chart.src = src;
-      chart.alt = `${item.title} scores${selectedOption ? ` sorted by ${selectedOption.label}` : ''}. Open full-size chart in a new tab.`;
+      chart.alt = `${chartTitle} scores${selectedOption ? ` sorted by ${selectedOption.label}` : ''}. Open full-size chart in a new tab.`;
       chartLink.classList.remove('is-loading');
       chartLink.removeAttribute('aria-busy');
-      if (!ok) chart.alt = `${item.title} chart could not be preloaded. Open full-size chart in a new tab.`;
+      if (!ok) chart.alt = `${chartTitle} chart could not be preloaded. Open full-size chart in a new tab.`;
     };
     preloader.onload = () => finish(true);
     preloader.onerror = () => finish(false);
